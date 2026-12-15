@@ -1,0 +1,6 @@
+harness/target/
+__pycache__/
+*.pyc
+*.vmem
+*.raw
+*.dmp

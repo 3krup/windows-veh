@@ -1,0 +1,14 @@
+[package]
+name = "veh-testcases"
+version = "0.1.0"
+edition = "2021"
+description = "Registers vectored exception/continue handlers from different memory types and prints ground truth for windows.veh"
+license = "MIT"
+
+# Deliberately no dependencies: kernel32 comes from the SDK import library,
+# NtQueryInformationProcess is resolved at runtime.
+[dependencies]
+
+[profile.release]
+opt-level = 1
+debug = true
