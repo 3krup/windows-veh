@@ -2,7 +2,7 @@
 
 **`windows.exceptionhooks`, a Volatility 3 plugin that finds exception handlers malware hides behind in Windows memory dumps.**
 
-📝 Blog post: [Who Handles the Handlers? VEH Memory Forensics in Volatility 3](https://ekrup.xyz/Blog/VEH-Memory-Forensics.html)
+📝 Blog post: [Who Handles the Handlers? VEH Memory Forensics in Volatility 3](https://ekrup.xyz/Blog/VEH-Memory-Forensics)
 
 ## What is this about
 
@@ -20,7 +20,7 @@ It then checks each handler. Is its code in a DLL on disk or in private memory? 
 
 In the lab test, `malfind` found nothing in the harness process. This plugin recovered all seven handlers at their exact addresses and flagged the unbacked and stomped ones. The blog post walks through the internals, the test and the false positives.
 
-This is a follow-up to [Detecting VEH Debuggers on Windows with Rust](https://ekrup.xyz/Blog/VEH-detecting.html), which does the same on a live system.
+This is a follow-up to [Detecting VEH Debuggers on Windows with Rust](https://ekrup.xyz/Blog/VEH-detecting), which does the same on a live system.
 
 ## Contents
 
@@ -79,7 +79,7 @@ python -m unittest discover -s tests -v
 
 ## Prior art
 
-Case, Sellers, McDonald, Moreira and Richard, *Defeating EDR Evading Malware with Memory Forensics* (DEF CON 32, 2024), describe `windows.veh`, `windows.ueh` and `windows.debugregisters`. Only `debugregisters` ships with Volatility 3. This repo is an independent open implementation. It adds VCH, WoW64, `KiUserExceptionDispatcher` hook checks, instrumentation callbacks, cross-process byte consensus and a data-flow-aware handler analysis. See the [blog post](https://ekrup.xyz/Blog/VEH-Memory-Forensics.html) for the comparison.
+Case, Sellers, McDonald, Moreira and Richard, *Defeating EDR Evading Malware with Memory Forensics* (DEF CON 32, 2024), describe `windows.veh`, `windows.ueh` and `windows.debugregisters`. Only `debugregisters` ships with Volatility 3. This repo is an independent open implementation. It adds VCH, WoW64, `KiUserExceptionDispatcher` hook checks, instrumentation callbacks, cross-process byte consensus and a data-flow-aware handler analysis. See the [blog post](https://ekrup.xyz/Blog/VEH-Memory-Forensics) for the comparison.
 
 ## License
 
